@@ -1,4 +1,7 @@
+
 # Astronaut
+<img width="601" height="473" alt="Screenshot 2026-12-16 163102" src="https://github.com/user-attachments/assets/1cf0e9b0-f9e1-4c0d-b68f-ffe27fa8e026" />
+
 
 Astronaut is a 2D action shooter built with Python and [pygame](https://www.pygame.org/). Fight off waves of alien enemies, take down the boss, and see how high you can get on the scoreboard.
 
